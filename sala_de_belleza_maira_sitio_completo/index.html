@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sala de Belleza Maira en Apancoyo, Sonsonate: alisados, mechas, tintes, peinados, maquillaje y productos capilares. Atención por cita.">
+<title>Sala de Belleza Maira | Belleza y cuidado capilar</title>
+<style>
+:root{--ink:#211d1b;--muted:#766d67;--cream:#fbf7f2;--rose:#eadbd3;--gold:#b18a60;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(251,247,242,.96);backdrop-filter:blur(10px);z-index:10;border-bottom:1px solid #eee5dc}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}.brand{font-family:Georgia,serif;font-size:1.35rem;letter-spacing:.04em}.brand span{display:block;font: .65rem Arial;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.links{display:flex;gap:22px;font-size:.9rem}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--ink);color:white;padding:13px 22px;border-radius:3px;border:0;font-weight:700;cursor:pointer}.btn.gold{background:var(--gold)}.btn:hover{opacity:.88}
+.hero{padding:76px 0 70px;background:linear-gradient(100deg,rgba(32,26,23,.78),rgba(32,26,23,.2)),url('imagenes/alisado-cabello-liso.webp') center/cover;color:white}
+.hero-inner{max-width:650px}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.75rem;color:#e6c9a7}.hero h1{font:clamp(2.8rem,7vw,5.2rem)/1.05 Georgia,serif;margin:16px 0}.hero p{font-size:1.1rem;max-width:530px;color:#f6eee8}
+section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font:clamp(2rem,4vw,3rem) Georgia,serif;margin:8px 0}.section-head p{color:var(--muted)}.eyebrow-dark{color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid #eee5dc;padding:26px;min-height:190px}.service .num{color:var(--gold);font:1.5rem Georgia}.service h3{font:1.5rem Georgia;margin:12px 0 6px}.service p{color:var(--muted);margin:0}
+.note{background:#f0e6dd;padding:25px;text-align:center;margin-top:22px;color:#5f5148}
+.booking{background:#211d1b;color:white}.booking .section-head p{color:#d5c9c0}.booking form{max-width:760px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:.88rem;color:#eadbd3}input,select,textarea{width:100%;padding:13px;border:1px solid #6c625b;border-radius:2px;background:#fff;color:#211d1b;font:inherit}textarea{min-height:100px;resize:vertical}.booking .btn{background:var(--gold);grid-column:1/-1;font-size:1rem}.small{font-size:.82rem;color:#c9bbb1;text-align:center;grid-column:1/-1;margin:0}
+.products{background:#f1e8e0}.product-box{max-width:760px;margin:auto;text-align:center;background:white;padding:32px;border:1px solid #e8ddd3}.product-box h3{font:1.7rem Georgia;margin-top:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-card{background:white;padding:28px;border:1px solid #eee5dc}.contact-card h3{font:1.5rem Georgia;margin-top:0}.contact-card p{color:var(--muted)}
+footer{padding:28px 0;background:#171412;color:#d7ccc4;text-align:center;font-size:.85rem}.wa-float{position:fixed;right:18px;bottom:18px;background:#168b54;color:#fff;padding:14px 18px;border-radius:40px;box-shadow:0 5px 20px #0003;font-weight:bold;z-index:20}
+@media(max-width:720px){.links{display:none}.hero{padding:60px 0}.grid{grid-template-columns:1fr}.booking form,.contact-grid{grid-template-columns:1fr}.field.full,.booking .btn,.small{grid-column:auto}section{padding:54px 0}}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-item{margin:0;background:#fff;border:1px solid #eee5dc;overflow:hidden}
+.gallery-item img{display:block;width:100%;height:300px;object-fit:cover}
+.gallery-item figcaption{padding:13px 15px;display:flex;flex-direction:column;gap:3px}
+.gallery-item figcaption strong{font:1.05rem Georgia,serif}
+.gallery-item figcaption span{font-size:.78rem;color:var(--muted)}
+@media(max-width:720px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery-item img{height:220px}}
+
+
+.brand-logo{display:flex;align-items:center;gap:12px}
+.brand-logo img{width:76px;height:64px;object-fit:contain;background:#000;border-radius:2px}
+.brand-logo .brand-copy{font-family:Georgia,serif;font-size:1.18rem;line-height:1.15}
+.brand-logo .brand-copy span{display:block;font: .62rem Arial;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+@media(max-width:720px){.brand-logo img{width:58px;height:50px}.brand-logo .brand-copy{font-size:1rem}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand-logo" href="#" aria-label="Sala de Belleza Maira, inicio"><img src="imagenes/logo-maira.webp" alt="Logotipo de Sala de Belleza Maira"><span class="brand-copy">Sala de Belleza Maira<span>Belleza · Estilo · Cuidado</span></span></a>
+<div class="links"><a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#productos">Productos</a><a href="#reservar">Reservar</a><a href="#contacto">Contacto</a></div>
+<a class="btn" href="#reservar">Agendar cita</a>
+</nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-inner">
+<div class="eyebrow">Tu belleza, nuestro cuidado</div>
+<h1>Un espacio para<br>sentirte hermosa.</h1>
+<p>Realza tu estilo con atención personalizada. Descubre nuestros servicios de belleza y cuidado capilar.</p>
+<a class="btn gold" href="#reservar">Solicitar una cita</a>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+<div class="section-head"><div class="eyebrow-dark">Nuestros servicios</div><h2>Detalles que hacen la diferencia</h2><p>Cada cabello y cada ocasión son únicos. Cuéntanos qué deseas y te ayudaremos a elegir la mejor opción.</p></div>
+<div class="grid">
+<article class="service"><div class="num">01</div><h3>Alisados</h3><p>Tratamientos para un cabello más liso, suave y manejable. La recomendación depende de tu tipo de cabello.</p></article>
+<article class="service"><div class="num">02</div><h3>Mechas</h3><p>Iluminaciones y cambios de color personalizados según el resultado que buscas.</p></article>
+<article class="service"><div class="num">03</div><h3>Tintes</h3><p>Coloración personalizada según tu cabello y el resultado que deseas.</p></article>
+<article class="service"><div class="num">04</div><h3>Peinados</h3><p>Opciones para eventos, celebraciones y ocasiones especiales.</p></article>
+<article class="service"><div class="num">05</div><h3>Maquillaje</h3><p>Maquillaje para realzar tu estilo en tus momentos especiales.</p></article>
+<article class="service"><div class="num">06</div><h3>Cuidado capilar</h3><p>Productos para acompañar tu rutina y mantener tu cabello cuidado.</p></article>
+<article class="service"><div class="num">07</div><h3>Asesoría personalizada</h3><p>Conversemos sobre tu idea, el largo de tu cabello y el resultado que deseas.</p></article>
+</div>
+<div class="note"><strong>Evaluación capilar gratuita:</strong> antes de realizar alisados, mechas o tintes, es necesario hacer un análisis del cabello en persona. Esta evaluación es totalmente gratis y nos ayuda a recomendarte el procedimiento adecuado.<br><br><strong>Atención exclusivamente por cita:</strong> todas las visitas y servicios se coordinan previamente por WhatsApp.</div>
+</div></section>
+
+
+<section id="galeria"><div class="wrap">
+<div class="section-head"><div class="eyebrow-dark">Nuestro trabajo</div><h2>Galería de resultados</h2><p>Una muestra de los trabajos realizados en Sala de Belleza Maira. Cada servicio se adapta a las necesidades de cada clienta.</p></div>
+<div class="gallery">
+<figure class="gallery-item"><img src="imagenes/alisado-proceso.webp" alt="Proceso de alisado" loading="lazy"><figcaption><strong>Proceso de alisado</strong><span>Alisados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/alisado-cabello-liso.webp" alt="Cabello liso y brillante" loading="lazy"><figcaption><strong>Cabello liso y brillante</strong><span>Alisados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/cabello-natural.webp" alt="Textura natural del cabello" loading="lazy"><figcaption><strong>Textura natural del cabello</strong><span>Alisados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/alisado-resultado.webp" alt="Resultado de alisado" loading="lazy"><figcaption><strong>Resultado de alisado</strong><span>Alisados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/mechas-tonos-caramelo.webp" alt="Mechas en tonos cálidos" loading="lazy"><figcaption><strong>Mechas en tonos cálidos</strong><span>Mechas y tintes</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/peinado-recogido.webp" alt="Peinado recogido para ocasión especial" loading="lazy"><figcaption><strong>Peinado recogido para ocasión especial</strong><span>Peinados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/peinado-fiesta.webp" alt="Peinado de fiesta con accesorios" loading="lazy"><figcaption><strong>Peinado de fiesta con accesorios</strong><span>Peinados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/cabello-largo-liso.webp" alt="Cabello largo y liso" loading="lazy"><figcaption><strong>Cabello largo y liso</strong><span>Alisados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/mechas.webp" alt="Trabajo de mechas" loading="lazy"><figcaption><strong>Trabajo de mechas</strong><span>Mechas y tintes</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/peinado-quinceanera.webp" alt="Peinado para quinceañera" loading="lazy"><figcaption><strong>Peinado para quinceañera</strong><span>Peinados</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/tinte-rojo.webp" alt="Coloración en tono rojo" loading="lazy"><figcaption><strong>Coloración en tono rojo</strong><span>Mechas y tintes</span></figcaption></figure>
+<figure class="gallery-item"><img src="imagenes/peinado-rizos.webp" alt="Peinado con rizos definidos" loading="lazy"><figcaption><strong>Peinado con rizos definidos</strong><span>Peinados</span></figcaption></figure>
+</div>
+</div></section>
+
+<section class="products" id="productos"><div class="wrap">
+<div class="section-head"><div class="eyebrow-dark">También tenemos</div><h2>Productos para tu cabello</h2><p>Encuentra opciones para complementar el cuidado de tu cabello en casa.</p></div>
+<div class="product-box"><h3>¿Buscas un producto en particular?</h3><p>Pregúntanos por disponibilidad, recomendaciones y precios.</p><a class="btn" href="https://wa.me/50375350124?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20productos%20para%20el%20cuidado%20del%20cabello.">Consultar productos por WhatsApp</a></div>
+</div></section>
+
+<section class="booking" id="reservar"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Reserva o cotiza</div><h2>Cuéntanos qué necesitas</h2><p>Atendemos exclusivamente por cita. Para alisados, mechas y tintes, primero coordinaremos un análisis capilar presencial totalmente gratis. Completa tus datos y se abrirá WhatsApp con tu solicitud.</p></div>
+<form id="bookingForm">
+<div class="field"><label for="name">Tu nombre *</label><input id="name" name="name" required placeholder="Nombre y apellido"></div>
+<div class="field"><label for="phone">Tu teléfono</label><input id="phone" name="phone" type="tel" placeholder="Número de contacto"></div>
+<div class="field"><label for="service">Servicio que deseas *</label><select id="service" name="service" required><option value="">Selecciona un servicio</option><option>Alisados</option><option>Mechas</option><option>Tintes</option><option>Peinados</option><option>Maquillaje</option><option>Productos para el cuidado del cabello</option><option>Análisis capilar gratuito (alisados, mechas o tintes)</option><option>Asesoría / cotización</option></select></div>
+<div class="field"><label for="date">Fecha preferida *</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="time">Hora preferida</label><input id="time" name="time" type="time"></div>
+<div class="field"><label for="length">Largo del cabello (si aplica)</label><select id="length" name="length"><option>No aplica / No sé</option><option>Corto</option><option>Medio</option><option>Largo</option><option>Extra largo</option></select></div>
+<div class="field full"><label for="details">Cuéntanos un poco más</label><textarea id="details" name="details" placeholder="Describe el resultado que buscas o agrega detalles importantes."></textarea></div>
+<button class="btn" type="submit">Enviar solicitud por WhatsApp</button>
+<p class="small">Este formulario no confirma automáticamente la cita ni verifica disponibilidad. Te contactaremos para confirmar el horario y la cotización.</p>
+</form>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+<div class="section-head"><div class="eyebrow-dark">Estamos para atenderte</div><h2>Contacto</h2><p>Escríbenos para consultar servicios, productos o disponibilidad.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>WhatsApp</h3><p>+503 7535-0124</p><a class="btn" href="https://wa.me/50375350124">Escribir por WhatsApp</a></div>
+<div class="contact-card"><h3>Visítanos</h3><p><strong>Ubicación:</strong> Colonia El Encanto, Apancoyo, Sonsonate, El Salvador.</p><p><strong>Atención:</strong> exclusivamente por cita previa.</p><p>Escríbenos por WhatsApp para coordinar tu visita.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sala+de+Belleza+Maira+Colonia+El+Encanto+Apancoyo+El+Salvador">Ver ubicación en Google Maps</a></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Sala de Belleza Maira. Todos los derechos reservados.</div></footer>
+<a class="wa-float" href="https://wa.me/50375350124?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios.">WhatsApp</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('date');
+const localToday=new Date();dateInput.min=new Date(localToday.getTime()-localToday.getTimezoneOffset()*60000).toISOString().split('T')[0];
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const message=[
+ 'Hola, Sala de Belleza Maira. Quisiera solicitar una cita/cotización.',
+ 'Nombre: '+v('name'),
+ 'Teléfono: '+(v('phone')||'No indicado'),
+ 'Servicio: '+v('service'),
+ 'Fecha preferida: '+v('date'),
+ 'Hora preferida: '+(v('time')||'Flexible / por coordinar'),
+ 'Largo del cabello: '+v('length'),
+ 'Detalles: '+(v('details')||'Sin detalles adicionales'),
+ '',
+ (['Alisados','Mechas','Tintes'].includes(v('service')) || v('service').includes('Análisis capilar')) ? 'Solicito coordinar primero el análisis capilar presencial gratuito.' : 'Entiendo que la cita queda pendiente de confirmación.'
+ ].join('\n');
+ window.open('https://wa.me/50375350124?text='+encodeURIComponent(message),'_blank','noopener');
+});
+</script>
+</body>
+</html>
